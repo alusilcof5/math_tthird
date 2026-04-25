@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Operaciones en ℝ · Conjuntos Numéricos · 3.º ESO</title>
+<link rel="stylesheet" href="../css/operations.css">
+</head>
+<body>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb">
+  <a href="#">🏠 Inicio</a>
+  <span class="sep">›</span>
+  <a href="#">Conjuntos Numéricos</a>
+  <span class="sep">›</span>
+  <span class="current">Operaciones en ℝ</span>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-ring ring-1"></div>
+  <div class="hero-ring ring-2"></div>
+  <p class="hero-label">Conjuntos Numéricos · Bloque 2 · 3.º ESO</p>
+  <h1>Operaciones<br>en <span class="accent">los Reales</span></h1>
+  <p class="hero-sub">Suma, resta, multiplica y divide — pero ahora sobre el territorio completo de ℝ. Un recorrido desde los naturales hasta los irracionales.</p>
+  <div class="hero-tags">
+    <span class="tag tag-N">ℕ Naturales</span>
+    <span class="tag tag-Z">ℤ Enteros</span>
+    <span class="tag tag-Q">ℚ Racionales</span>
+    <span class="tag tag-I">𝕀 Irracionales</span>
+    <span class="tag tag-R">ℝ Reales</span>
+  </div>
+</header>
+
+<!-- LAYOUT -->
+<div class="layout">
+
+  <!-- SIDENAV -->
+  <aside class="sidenav">
+    <div class="sidenav-inner">
+      <h5>Contenidos</h5>
+      <a href="#intro"   class="active"><span class="dot" style="background:var(--mist)"></span>Introducción</a>
+      <a href="#naturales"><span class="dot" style="background:var(--N)"></span>En ℕ</a>
+      <a href="#enteros"> <span class="dot" style="background:var(--Z)"></span>En ℤ</a>
+      <a href="#racionales"><span class="dot" style="background:var(--Q)"></span>En ℚ</a>
+      <a href="#irracionales"><span class="dot" style="background:var(--I)"></span>En 𝕀</a>
+      <a href="#reales">  <span class="dot" style="background:var(--R)"></span>En ℝ</a>
+      <a href="#propiedades"><span class="dot" style="background:#f59e0b"></span>Propiedades</a>
+      <a href="#calc">   <span class="dot" style="background:#a78bfa"></span>Calculadora</a>
+      <a href="#quiz">   <span class="dot" style="background:#34d399"></span>Quiz</a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- ══ INTRO ══ -->
+    <section class="section" id="intro">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(59,130,246,.12);color:var(--mist)">🗺️</div>
+        <div>
+          <h2>¿Por qué estudiar operaciones en ℝ?</h2>
+          <p>Cada conjunto numérico amplía lo que podemos <em>hacer</em> con los números. Aquí veremos qué operaciones son posibles en cada familia y cómo se comportan.</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card">
+          <div class="op-label" style="color:var(--mist)">La idea clave</div>
+          <h4>Operaciones cerradas</h4>
+          <p>Una operación es <strong>cerrada</strong> en un conjunto si el resultado siempre pertenece a ese mismo conjunto. No siempre ocurre: 3 − 5 sale de ℕ, ¼ sale de ℤ...</p>
+          <div class="tip-box tip-info">
+            <span class="ti">💡</span>
+            <span>Cada vez que un conjunto "falla" en alguna operación, necesitamos ampliar la familia numérica.</span>
+          </div>
+        </div>
+        <div class="op-card">
+          <div class="op-label" style="color:var(--mist)">El mapa del viaje</div>
+          <h4>De ℕ a ℝ paso a paso</h4>
+          <p>Añadimos conjuntos para <em>corregir carencias</em>:</p>
+          <div class="ex-strip" style="flex-direction:column;gap:5px;margin-top:8px;">
+            <div class="ex-chip" style="text-align:left">ℕ → falla en <strong>resta</strong> (3−5) → aparece ℤ</div>
+            <div class="ex-chip" style="text-align:left">ℤ → falla en <strong>división</strong> (1÷3) → aparece ℚ</div>
+            <div class="ex-chip" style="text-align:left">ℚ → falla en <strong>raíces</strong> (√2) → aparece ℝ</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ NATURALES ══ -->
+    <section class="section" id="naturales">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(245,158,11,.12);color:var(--N)">ℕ</div>
+        <div>
+          <h2 style="color:var(--N)">Operaciones en ℕ</h2>
+          <p>Los números para contar. Operan bien en suma y producto, pero tienen límites claros.</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <!-- Suma -->
+        <div class="op-card" style="border-color:rgba(245,158,11,.2)">
+          <div class="op-label" style="color:var(--N)">Suma ✅ cerrada</div>
+          <h4>a + b</h4>
+          <p>Sumar dos naturales siempre da un natural. Es la operación más básica: contar grupos de objetos.</p>
+          <div class="formula">5 + 8 = 13 ∈ ℕ</div>
+          <div class="ex-strip"><span class="ex-chip">0+0=0</span><span class="ex-chip">7+3=10</span><span class="ex-chip">100+1=101</span></div>
+          <div class="tip-box tip-ok"><span class="ti">✅</span><span>El resultado es siempre ≥ que los sumandos. ℕ es cerrado en +.</span></div>
+        </div>
+
+        <!-- Producto -->
+        <div class="op-card" style="border-color:rgba(245,158,11,.2)">
+          <div class="op-label" style="color:var(--N)">Multiplicación ✅ cerrada</div>
+          <h4>a × b</h4>
+          <p>Suma repetida. El producto de dos naturales siempre es natural. El elemento neutro es el 1.</p>
+          <div class="formula">6 × 7 = 42 ∈ ℕ</div>
+          <div class="ex-strip"><span class="ex-chip">1×n=n</span><span class="ex-chip">0×n=0</span><span class="ex-chip">4×5=20</span></div>
+          <div class="tip-box tip-ok"><span class="ti">✅</span><span>ℕ es cerrado en ×. Pero 0 hace que el producto sea 0 para cualquier factor.</span></div>
+        </div>
+
+        <!-- Resta -->
+        <div class="op-card" style="border-color:rgba(244,63,94,.25)">
+          <div class="op-label" style="color:var(--R)">Resta ❌ NO siempre cerrada</div>
+          <h4>a − b</h4>
+          <p>Solo funciona si <strong>a ≥ b</strong>. En cuanto el sustraendo es mayor, el resultado escapa de ℕ.</p>
+          <div class="formula">3 − 5 = −2  ∉ ℕ  ⚠️</div>
+          <div class="ex-strip"><span class="ex-chip">8−3=5✓</span><span class="ex-chip">5−5=0✓</span><span class="ex-chip">2−7=?✗</span></div>
+          <div class="tip-box tip-err"><span class="ti">❌</span><span>Para que 3−5 tenga sentido necesitamos ampliar a ℤ.</span></div>
+        </div>
+
+        <!-- División -->
+        <div class="op-card" style="border-color:rgba(244,63,94,.25)">
+          <div class="op-label" style="color:var(--R)">División ❌ NO siempre cerrada</div>
+          <h4>a ÷ b</h4>
+          <p>Solo es exacta si b divide a a. En otro caso el cociente no es natural: necesitamos fracciones.</p>
+          <div class="formula">7 ÷ 2 = 3,5  ∉ ℕ  ⚠️</div>
+          <div class="ex-strip"><span class="ex-chip">8÷4=2✓</span><span class="ex-chip">9÷3=3✓</span><span class="ex-chip">5÷2=?✗</span></div>
+          <div class="tip-box tip-err"><span class="ti">❌</span><span>La división exacta requiere ℚ. Además, dividir por 0 es siempre imposible.</span></div>
+        </div>
+      </div>
+
+      <div class="tip-box tip-warn">
+        <span class="ti">⚠️</span>
+        <div><strong>Potencias y raíces en ℕ:</strong> aⁿ con n∈ℕ siempre da natural. Las raíces, en cambio, pueden salir de ℕ (√2 ∉ ℕ) e incluso de ℚ.</div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ ENTEROS ══ -->
+    <section class="section" id="enteros">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(59,130,246,.12);color:var(--Z)">ℤ</div>
+        <div>
+          <h2 style="color:var(--Z)">Operaciones en ℤ</h2>
+          <p>Añadimos los negativos. La resta ya es siempre posible, pero la división sigue siendo problemática.</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card" style="border-color:rgba(59,130,246,.25)">
+          <div class="op-label" style="color:var(--Z)">Suma y resta ✅ cerradas</div>
+          <h4>a ± b en ℤ</h4>
+          <p>Ahora la resta siempre tiene resultado: positivo, negativo o cero. La clave es la <strong>regla de los signos</strong>.</p>
+          <div class="formula">−4 + (−3) = −7 ∈ ℤ
+(+5) − (−2) = +7 ∈ ℤ</div>
+          <div class="tip-box tip-info" style="margin-top:10px"><span class="ti">📐</span><span><strong>Regla de signos en suma:</strong> Si tienen igual signo, suma y pon ese signo. Si tienen signos distintos, resta el menor del mayor y pon el signo del mayor.</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(59,130,246,.25)">
+          <div class="op-label" style="color:var(--Z)">Multiplicación ✅ cerrada</div>
+          <h4>a × b en ℤ</h4>
+          <p>El producto de enteros es siempre entero. Aplicamos la <strong>regla de signos del producto</strong>.</p>
+          <div class="formula">(+) × (+) = (+)
+(−) × (−) = (+)
+(+) × (−) = (−)</div>
+          <div class="ex-strip"><span class="ex-chip">(−3)×(−4)=+12</span><span class="ex-chip">(+5)×(−2)=−10</span></div>
+          <div class="tip-box tip-ok"><span class="ti">✅</span><span>Signo igual → positivo. Signo distinto → negativo. Siempre.</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(244,63,94,.25)">
+          <div class="op-label" style="color:var(--R)">División ❌ NO siempre cerrada</div>
+          <h4>a ÷ b en ℤ</h4>
+          <p>Los signos funcionan igual que en el producto, pero el cociente puede no ser entero.</p>
+          <div class="formula">(−12) ÷ (+3) = −4 ∈ ℤ ✓
+(−7) ÷ (+2) = −3,5 ∉ ℤ ✗</div>
+          <div class="tip-box tip-err"><span class="ti">❌</span><span>Para (−7)÷2 = −3,5 necesitamos ℚ. Los enteros no son cerrados en ÷.</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(59,130,246,.25)">
+          <div class="op-label" style="color:var(--Z)">Potencias de base entera</div>
+          <h4>aⁿ con n ∈ ℕ</h4>
+          <p>El resultado es siempre entero. El signo depende del exponente.</p>
+          <div class="formula">(−2)³ = −8 ∈ ℤ
+(−3)² = +9 ∈ ℤ</div>
+          <div class="tip-box tip-info"><span class="ti">💡</span><span>Base negativa con exponente <strong>par</strong> → positivo. Con exponente <strong>impar</strong> → negativo.</span></div>
+        </div>
+      </div>
+
+      <div class="op-card" style="margin-top:4px;">
+        <div class="op-label" style="color:var(--Z)">Paso a paso: operar con enteros</div>
+        <h4 style="margin-bottom:16px">Ejemplo: calcular −3 + 8 × (−2) − (−5)</h4>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num" style="background:rgba(59,130,246,.2);color:var(--Z)">1</div>
+            <div class="step-body"><strong>Jerarquía: primero multiplicaciones</strong><p>8 × (−2) = −16</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num" style="background:rgba(59,130,246,.2);color:var(--Z)">2</div>
+            <div class="step-body"><strong>Resolver paréntesis restantes</strong><p>−(−5) = +5 (cambio de signo)</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num" style="background:rgba(59,130,246,.2);color:var(--Z)">3</div>
+            <div class="step-body"><strong>Sumar de izquierda a derecha</strong><p>−3 + (−16) + 5 = −3 − 16 + 5 = <strong>−14</strong></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ RACIONALES ══ -->
+    <section class="section" id="racionales">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(139,92,246,.12);color:var(--Q)">ℚ</div>
+        <div>
+          <h2 style="color:var(--Q)">Operaciones en ℚ</h2>
+          <p>Fracciones y decimales exactos o periódicos. Aquí la suma, resta, multiplicación y división son todas cerradas (excepto ÷0).</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card" style="border-color:rgba(139,92,246,.25)">
+          <div class="op-label" style="color:var(--Q)">Suma de fracciones</div>
+          <h4>a/b + c/d</h4>
+          <p>Si los denominadores son distintos, hay que buscar el <strong>mínimo común múltiplo (mcm)</strong> y amplificar.</p>
+          <div class="formula">1/4 + 2/6 = 3/12 + 4/12 = 7/12</div>
+          <div class="steps" style="margin-top:10px">
+            <div class="step"><div class="step-num" style="background:rgba(139,92,246,.2);color:var(--Q)">1</div><div class="step-body"><strong>mcm(4,6) = 12</strong><p>4→×3, 6→×2</p></div></div>
+            <div class="step"><div class="step-num" style="background:rgba(139,92,246,.2);color:var(--Q)">2</div><div class="step-body"><strong>Amplificar</strong><p>1×3/12 + 2×2/12 = 3/12 + 4/12</p></div></div>
+            <div class="step"><div class="step-num" style="background:rgba(139,92,246,.2);color:var(--Q)">3</div><div class="step-body"><strong>Sumar numeradores</strong><p>7/12 (irreducible)</p></div></div>
+          </div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(139,92,246,.25)">
+          <div class="op-label" style="color:var(--Q)">Multiplicación de fracciones</div>
+          <h4>a/b × c/d = (a×c)/(b×d)</h4>
+          <p>Numerador por numerador, denominador por denominador. Simplificar antes si es posible.</p>
+          <div class="formula">3/4 × 8/9 = 24/36 = 2/3</div>
+          <div class="tip-box tip-info"><span class="ti">💡</span><span>Simplifica en cruz antes de multiplicar: 3 con 9 → ÷3; 8 con 4 → ÷4. Así evitas números grandes.</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(139,92,246,.25)">
+          <div class="op-label" style="color:var(--Q)">División de fracciones ✅</div>
+          <h4>a/b ÷ c/d = a/b × d/c</h4>
+          <p>Multiplicar por la fracción inversa (fracciones recíprocas). ¡Ahora la división siempre es posible (si c ≠ 0)!</p>
+          <div class="formula">5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4</div>
+          <div class="tip-box tip-ok"><span class="ti">✅</span><span>ℚ es cerrado en las 4 operaciones básicas (excepto dividir por cero, que es imposible en cualquier conjunto).</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(139,92,246,.25)">
+          <div class="op-label" style="color:var(--Q)">Decimales racionales</div>
+          <h4>Exactos y periódicos</h4>
+          <p>Todo racional tiene un decimal que <strong>termina</strong> (exacto) o que <strong>se repite</strong> con un período fijo.</p>
+          <div class="formula">1/4 = 0,25        (exacto)
+1/3 = 0,333…     (puro)
+1/6 = 0,1666…    (mixto)</div>
+          <div class="tip-box tip-info"><span class="ti">💡</span><span>Si el denominador (simplificado) solo tiene factores 2 y/o 5, el decimal es exacto.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ IRRACIONALES ══ -->
+    <section class="section" id="irracionales">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(16,185,129,.12);color:var(--I)">𝕀</div>
+        <div>
+          <h2 style="color:var(--I)">Operaciones con Irracionales</h2>
+          <p>Aquí el comportamiento es sorprendente: operar irracionales puede dar racionales, y viceversa.</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card" style="border-color:rgba(16,185,129,.25)">
+          <div class="op-label" style="color:var(--I)">Raíces cuadradas</div>
+          <h4>√a — cuándo es irracional</h4>
+          <p>√a ∈ ℚ solo si <em>a</em> es un cuadrado perfecto. En cualquier otro caso, √a es irracional.</p>
+          <div class="formula">√4  = 2       ∈ ℤ  ✓
+√9  = 3       ∈ ℤ  ✓
+√2  = 1,414… ∉ ℚ  ✗
+√5  = 2,236… ∉ ℚ  ✗</div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(16,185,129,.25)">
+          <div class="op-label" style="color:var(--I)">Operaciones con radicales</div>
+          <h4>Simplificar √</h4>
+          <p>Buscamos factores cuadrados perfectos bajo la raíz para simplificar.</p>
+          <div class="formula">√12 = √(4×3) = 2√3
+√50 = √(25×2) = 5√2
+√72 = √(36×2) = 6√2</div>
+          <div class="tip-box tip-info"><span class="ti">💡</span><span>Descompón el radicando en factores. Saca pares como factor fuera de la raíz.</span></div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(16,185,129,.25)">
+          <div class="op-label" style="color:var(--I)">Suma de irracionales</div>
+          <h4>Solo se suman términos semejantes</h4>
+          <p>Igual que con variables algebraicas: solo puedes sumar radicales con el mismo radicando.</p>
+          <div class="formula">3√2 + 5√2 = 8√2  ✓
+√3 + √2 = √3+√2  (no simplifica)
+√8 + √2 = 2√2+√2 = 3√2  ✓</div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(16,185,129,.25)">
+          <div class="op-label" style="color:var(--I)">¡Sorpresas del infinito!</div>
+          <h4>Irracional ± irracional puede ser racional</h4>
+          <p>Este es el resultado más contraintuitivo. Dos irracionales pueden cancelarse mutuamente.</p>
+          <div class="formula">π + (−π) = 0  ∈ ℚ  😮
+√2 × √2 = 2  ∈ ℕ  😮
+√2 + (−√2) = 0 ∈ ℤ 😮</div>
+          <div class="tip-box tip-warn"><span class="ti">⚠️</span><span>No asumas que irracional op. irracional = irracional. ¡Siempre comprueba!</span></div>
+        </div>
+      </div>
+
+      <!-- Producto y cociente de radicales -->
+      <div class="op-card" style="margin-top:4px;">
+        <div class="op-label" style="color:var(--I)">Producto y cociente de radicales</div>
+        <div class="op-grid" style="margin-top:12px;margin-bottom:0;">
+          <div>
+            <h4>√a × √b = √(a×b)</h4>
+            <div class="formula">√3 × √12 = √36 = 6 ∈ ℕ
+√2 × √8  = √16 = 4 ∈ ℕ
+√5 × √5  = √25 = 5 ∈ ℕ</div>
+          </div>
+          <div>
+            <h4>√a ÷ √b = √(a/b)</h4>
+            <div class="formula">√18 ÷ √2 = √9 = 3 ∈ ℕ
+√50 ÷ √2 = √25 = 5 ∈ ℕ
+√6  ÷ √3 = √2 ∉ ℚ</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Racionalización -->
+      <div class="op-card" style="margin-top:18px;border-color:rgba(16,185,129,.25)">
+        <div class="op-label" style="color:var(--I)">Racionalización del denominador</div>
+        <h4>Eliminar radicales del denominador</h4>
+        <p>No es correcto dejar un radical en el denominador de una fracción. Se multiplica numerador y denominador por ese radical.</p>
+        <div class="op-grid" style="margin-top:12px;margin-bottom:0;">
+          <div>
+            <h4 style="font-size:.9rem;margin-bottom:8px">Caso simple: 1/√2</h4>
+            <div class="steps">
+              <div class="step"><div class="step-num" style="background:rgba(16,185,129,.2);color:var(--I)">1</div><div class="step-body"><strong>Multiplicar por √2/√2</strong><p>1/√2 × √2/√2</p></div></div>
+              <div class="step"><div class="step-num" style="background:rgba(16,185,129,.2);color:var(--I)">2</div><div class="step-body"><strong>Resultado</strong><p>√2/2 ✓ (sin radical abajo)</p></div></div>
+            </div>
+          </div>
+          <div>
+            <h4 style="font-size:.9rem;margin-bottom:8px">Caso conjugado: 1/(3+√2)</h4>
+            <div class="steps">
+              <div class="step"><div class="step-num" style="background:rgba(16,185,129,.2);color:var(--I)">1</div><div class="step-body"><strong>Multiplicar por (3−√2)/(3−√2)</strong><p>Conjugado del denominador</p></div></div>
+              <div class="step"><div class="step-num" style="background:rgba(16,185,129,.2);color:var(--I)">2</div><div class="step-body"><strong>Denominador: diferencia de cuadrados</strong><p>(3)²−(√2)² = 9−2 = 7</p></div></div>
+              <div class="step"><div class="step-num" style="background:rgba(16,185,129,.2);color:var(--I)">3</div><div class="step-body"><strong>Resultado</strong><p>(3−√2)/7 ✓</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ REALES ══ -->
+    <section class="section" id="reales">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(244,63,94,.12);color:var(--R)">ℝ</div>
+        <div>
+          <h2 style="color:var(--R)">Operaciones en ℝ — El campo completo</h2>
+          <p>En ℝ ya no hay sorpresas: suma, resta, multiplicación y división (sin 0) son siempre posibles y el resultado es siempre real.</p>
+        </div>
+      </div>
+
+      <!-- tabla comparativa -->
+      <div style="overflow-x:auto;margin-bottom:24px;">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Operación</th>
+              <th style="color:var(--N)">ℕ</th>
+              <th style="color:var(--Z)">ℤ</th>
+              <th style="color:var(--Q)">ℚ</th>
+              <th style="color:var(--I)">𝕀</th>
+              <th style="color:var(--R)">ℝ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="font-family:'Sora',sans-serif;font-weight:600;">Suma</td>
+              <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">±</td><td class="yes">✓</td></tr>
+            <tr><td style="font-family:'Sora',sans-serif;font-weight:600;">Resta</td>
+              <td class="no">±</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">±</td><td class="yes">✓</td></tr>
+            <tr><td style="font-family:'Sora',sans-serif;font-weight:600;">Multiplicación</td>
+              <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">±</td><td class="yes">✓</td></tr>
+            <tr><td style="font-family:'Sora',sans-serif;font-weight:600;">División</td>
+              <td class="no">±</td><td class="no">±</td><td class="yes">✓*</td><td class="no">±</td><td class="yes">✓*</td></tr>
+            <tr><td style="font-family:'Sora',sans-serif;font-weight:600;">Potencia (exp. ℕ)</td>
+              <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">±</td><td class="yes">✓</td></tr>
+            <tr class="row-R"><td style="font-family:'Sora',sans-serif;font-weight:600;color:var(--R)">√ (raíz cuad. ≥0)</td>
+              <td class="no">±</td><td class="no">±</td><td class="no">±</td><td class="no">±</td><td class="yes" style="color:var(--R)">✓</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:.78rem;color:rgba(191,219,254,.4);margin-top:-6px;">* Excepto divisor = 0. ± = depende de los valores concretos.</p>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card" style="border-color:rgba(244,63,94,.2)">
+          <div class="op-label" style="color:var(--R)">ℝ como campo</div>
+          <h4>Las 4 operaciones siempre cierran</h4>
+          <p>ℝ es un <strong>campo</strong> matemático: suma, resta, multiplicación y división (÷0 excluido) siempre producen un real. No hay "escapatoria" del conjunto.</p>
+          <div class="formula">π − e ∈ ℝ  ✓
+√2 × √3 = √6 ∈ ℝ  ✓
+π ÷ 2 ∈ ℝ  ✓</div>
+        </div>
+
+        <div class="op-card" style="border-color:rgba(244,63,94,.2)">
+          <div class="op-label" style="color:var(--R)">Raíz cuadrada en ℝ≥0</div>
+          <h4>√a siempre existe si a ≥ 0</h4>
+          <p>En ℝ, todo número no negativo tiene raíz cuadrada real. El resultado puede ser racional o irracional, pero siempre real.</p>
+          <div class="formula">√0 = 0 ∈ ℕ
+√4 = 2 ∈ ℕ
+√2 ≈ 1.414 ∈ ℝ\ℚ
+√(-1) ∉ ℝ  ❌</div>
+          <div class="tip-box tip-err"><span class="ti">❌</span><span>La raíz de un negativo no existe en ℝ. Para eso existe ℂ (números complejos, fuera de este curso).</span></div>
+        </div>
+      </div>
+
+      <!-- Intervalos en R -->
+      <div class="op-card" style="margin-top:4px;border-color:rgba(244,63,94,.2)">
+        <div class="op-label" style="color:var(--R)">Intervalos en ℝ — representar conjuntos de reales</div>
+        <h4 style="margin-bottom:16px">Notación de intervalos</h4>
+        <div class="op-grid" style="margin-bottom:0">
+          <div>
+            <div class="formula">[a, b]  → cerrado: incluye a y b
+(a, b)  → abierto: excluye a y b
+[a, b)  → semiabierto
+(−∞, b] → todos los reales ≤ b
+[a, +∞) → todos los reales ≥ a</div>
+          </div>
+          <div>
+            <div class="tip-box tip-info"><span class="ti">📏</span><span><strong>[2, 5)</strong> significa "todos los reales x tales que 2 ≤ x &lt; 5". El corchete incluye, el paréntesis excluye. ∞ siempre va con paréntesis.</span></div>
+            <div class="ex-strip" style="margin-top:10px">
+              <span class="ex-chip">x ≥ 3 → [3, +∞)</span>
+              <span class="ex-chip">−1 &lt; x ≤ 4 → (−1, 4]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ PROPIEDADES ══ -->
+    <section class="section" id="propiedades">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(245,158,11,.12);color:#fbbf24">⚖️</div>
+        <div>
+          <h2>Propiedades de las operaciones en ℝ</h2>
+          <p>Estas leyes funcionan para todos los reales y son la base del álgebra.</p>
+        </div>
+      </div>
+
+      <div class="op-grid">
+        <div class="op-card">
+          <div class="op-label" style="color:#fbbf24">Conmutativa</div>
+          <h4>El orden no importa</h4>
+          <div class="formula">a + b = b + a
+a × b = b × a</div>
+          <div class="ex-strip"><span class="ex-chip">3+5=5+3</span><span class="ex-chip">√2×π=π×√2</span></div>
+          <div class="tip-box tip-warn"><span class="ti">⚠️</span><span>No vale para resta ni división: 5−3 ≠ 3−5.</span></div>
+        </div>
+
+        <div class="op-card">
+          <div class="op-label" style="color:#fbbf24">Asociativa</div>
+          <h4>Los paréntesis se pueden mover</h4>
+          <div class="formula">(a+b)+c = a+(b+c)
+(a×b)×c = a×(b×c)</div>
+          <div class="ex-strip"><span class="ex-chip">(2+3)+4=2+(3+4)</span></div>
+          <div class="tip-box tip-warn"><span class="ti">⚠️</span><span>No vale para resta ni división.</span></div>
+        </div>
+
+        <div class="op-card">
+          <div class="op-label" style="color:#fbbf24">Distributiva</div>
+          <h4>× distribuye sobre +</h4>
+          <div class="formula">a×(b+c) = a×b + a×c</div>
+          <div class="ex-strip"><span class="ex-chip">3×(4+5)=12+15=27</span></div>
+          <p style="font-size:.85rem;color:rgba(191,219,254,.7);margin-top:8px;">Esta propiedad conecta suma y multiplicación. Es la base para factorizar y expandir expresiones algebraicas.</p>
+        </div>
+
+        <div class="op-card">
+          <div class="op-label" style="color:#fbbf24">Elementos neutros e inversos</div>
+          <h4>Identidades del campo ℝ</h4>
+          <div class="formula">a + 0 = a        (neutro suma)
+a × 1 = a        (neutro prod.)
+a + (−a) = 0     (inverso suma)
+a × (1/a) = 1    (inverso prod.)</div>
+          <div class="tip-box tip-ok"><span class="ti">✅</span><span>Todo real tiene opuesto (−a) e inverso (1/a con a≠0). Esto hace de ℝ un "campo" algebraico.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ CALCULADORA INTERACTIVA ══ -->
+    <section class="section" id="calc">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(139,92,246,.12);color:#a78bfa">🧮</div>
+        <div>
+          <h2>Calculadora de operaciones en ℝ</h2>
+          <p>Practica y comprueba resultados. La calculadora también clasifica el resultado en su conjunto.</p>
+        </div>
+      </div>
+
+      <div class="calc-wrap">
+        <div class="calc-tabs">
+          <button class="calc-tab active" onclick="switchTab('basic')">Básica (±×÷)</button>
+          <button class="calc-tab" onclick="switchTab('fracciones')">Fracciones</button>
+          <button class="calc-tab" onclick="switchTab('radicales')">Radicales</button>
+          <button class="calc-tab" onclick="switchTab('potencias')">Potencias</button>
+        </div>
+
+        <!-- Básica -->
+        <div class="calc-panel active" id="panel-basic">
+          <div class="calc-row">
+            <div class="calc-field"><label>Número a</label><input type="number" id="ba" placeholder="ej: −3.5" step="any"/></div>
+            <div class="calc-field" style="flex:0 0 80px"><label>Operación</label>
+              <select id="bop">
+                <option>+</option><option>−</option><option>×</option><option>÷</option>
+              </select>
+            </div>
+            <div class="calc-field"><label>Número b</label><input type="number" id="bb" placeholder="ej: 2" step="any"/></div>
+            <button class="btn-calc" onclick="calcBasic()">Calcular</button>
+          </div>
+          <div class="calc-result" id="res-basic"><div class="r-label">Resultado</div><span style="color:rgba(191,219,254,.3)">Introduce valores y pulsa calcular</span></div>
+        </div>
+
+        <!-- Fracciones -->
+        <div class="calc-panel" id="panel-fracciones">
+          <div class="calc-row">
+            <div class="calc-field"><label>Numerador a</label><input type="number" id="fa1" placeholder="3" step="1"/></div>
+            <div class="calc-field"><label>Denominador a</label><input type="number" id="fa2" placeholder="4" step="1"/></div>
+            <div class="calc-field" style="flex:0 0 80px"><label>Operación</label>
+              <select id="fop"><option>+</option><option>−</option><option>×</option><option>÷</option></select>
+            </div>
+            <div class="calc-field"><label>Numerador b</label><input type="number" id="fb1" placeholder="1" step="1"/></div>
+            <div class="calc-field"><label>Denominador b</label><input type="number" id="fb2" placeholder="6" step="1"/></div>
+            <button class="btn-calc" onclick="calcFrac()">Calcular</button>
+          </div>
+          <div class="calc-result" id="res-frac"><div class="r-label">Resultado</div><span style="color:rgba(191,219,254,.3)">Introduce la fracción y pulsa calcular</span></div>
+        </div>
+
+        <!-- Radicales -->
+        <div class="calc-panel" id="panel-radicales">
+          <div class="calc-row">
+            <div class="calc-field"><label>Índice n</label><input type="number" id="ri" value="2" min="2" max="10" step="1"/></div>
+            <div class="calc-field"><label>Radicando a</label><input type="number" id="ra" placeholder="ej: 18" step="any"/></div>
+            <button class="btn-calc" onclick="calcRad()">Calcular ⁿ√a</button>
+          </div>
+          <div class="calc-result" id="res-rad"><div class="r-label">Resultado</div><span style="color:rgba(191,219,254,.3)">Introduce el radicando</span></div>
+        </div>
+
+        <!-- Potencias -->
+        <div class="calc-panel" id="panel-potencias">
+          <div class="calc-row">
+            <div class="calc-field"><label>Base a</label><input type="number" id="pa" placeholder="ej: −2" step="any"/></div>
+            <div class="calc-field"><label>Exponente n</label><input type="number" id="pn" placeholder="ej: 3" step="1"/></div>
+            <button class="btn-calc" onclick="calcPow()">Calcular aⁿ</button>
+          </div>
+          <div class="calc-result" id="res-pow"><div class="r-label">Resultado</div><span style="color:rgba(191,219,254,.3)">Introduce base y exponente</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr"></div>
+
+    <!-- ══ QUIZ ══ -->
+    <section class="section" id="quiz">
+      <div class="section-header">
+        <div class="section-icon" style="background:rgba(16,185,129,.12);color:var(--I)">🎯</div>
+        <div>
+          <h2>Quiz — Operaciones en ℝ</h2>
+          <p>8 preguntas que cubren todos los conjuntos. ¡Demuestra lo que sabes!</p>
+        </div>
+      </div>
+
+      <div class="quiz-wrap">
+        <div class="q-prog" id="qProg"></div>
+        <div id="qCards"></div>
+        <div class="q-result" id="qResult">
+          <div class="q-result-big" id="qBig"></div>
+          <p class="q-result-msg" id="qMsg"></p>
+          <button class="btn-reset" onclick="resetQuiz()">🔄 Repetir quiz</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CLOSING ══ -->
+    <div class="closing">
+      <h3>🏁 Lo que has aprendido en este bloque</h3>
+      <p>
+        Cada conjunto numérico amplia las operaciones posibles: ℕ suma y multiplica; ℤ permite la resta; ℚ completa la división; ℝ incluye todas las raíces y longitudes irracionales. Las propiedades (conmutativa, asociativa, distributiva) son las mismas reglas del juego para todos.
+      </p>
+      <div class="closing-quote">
+        💭 Si ℝ tiene "todos los números posibles en la recta", ¿qué necesitaría aparecer para que tuviéramos que ampliar de nuevo el conjunto? ¿Has oído hablar de √(−1)?
+      </div>
+    </div>
+
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Conjuntos Numéricos · 3.º ESO</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.js"></script>
+<link rel="stylesheet" href="../css/numeric_one.css">
+</head>
+<body>
+
+
+<div id="app">
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress" style="width: 0%"></div>
+  </div>
+  <div class="step-label" id="step-label"></div>
+
+  <!-- Screen 0: Inicio -->
+  <div class="screen active" id="screen-0">
+    <div class="tag">Modulo 1</div>
+    <h1>Las letras<br>tambien calculan</h1>
+    <p class="subtitle">Aprende a usar letras como numeros. Rapido, directo, sin rodeos.</p>
+    <button class="btn-primary large" onclick="goTo(1)">Iniciar mision</button>
+  </div>
+
+  <!-- Screen 1: Idea clave 1 -->
+  <div class="screen" id="screen-1">
+    <div class="tag">Concepto 1</div>
+    <h1>Que es una expresion algebraica</h1>
+    <div class="concept-box">
+      <p>Es una combinacion de numeros, letras y operaciones que representa una cantidad desconocida.</p>
+      <div class="expr-display">3x + 5</div>
+    </div>
+    <button class="btn-primary" onclick="goTo(2)">Entendido, siguiente</button>
+  </div>
+
+  <!-- Screen 2: Pregunta 1 -->
+  <div class="screen" id="screen-2">
+    <div class="tag">Pregunta 1</div>
+    <h1>Cual es una expresion algebraica?</h1>
+    <div class="options-grid" id="opts-1">
+      <button class="option-btn" onclick="answer(this, false, 'q1')"><span class="option-index">A</span> 12 + 8 = 20</button>
+      <button class="option-btn" onclick="answer(this, true, 'q1')"><span class="option-index">B</span> 4n - 7</button>
+      <button class="option-btn" onclick="answer(this, false, 'q1')"><span class="option-index">C</span> 100 dividido entre 4</button>
+    </div>
+    <button class="btn-primary" id="btn-q1" style="display:none;" onclick="goTo(3)">Continuar</button>
+  </div>
+
+  <!-- Screen 3: Feedback 1 -->
+  <div class="screen" id="screen-3">
+    <div id="fb1"></div>
+    <button class="btn-primary" onclick="goTo(4)">Siguiente concepto</button>
+  </div>
+
+  <!-- Screen 4: Idea clave 2 -->
+  <div class="screen" id="screen-4">
+    <div class="tag">Concepto 2</div>
+    <h1>Variables y coeficientes</h1>
+    <div class="concept-box">
+      <p>La <strong>letra</strong> es la variable: representa un valor desconocido.<br>El <strong>numero delante</strong> de ella es el coeficiente.</p>
+      <div class="expr-display">5x</div>
+      <p style="font-size:0.88rem; color:#4a6e57; margin-top:0.5rem;">5 = coeficiente &nbsp;|&nbsp; x = variable</p>
+    </div>
+    <button class="btn-primary" onclick="goTo(5)">Claro, siguiente</button>
+  </div>
+
+  <!-- Screen 5: Pregunta 2 -->
+  <div class="screen" id="screen-5">
+    <div class="tag">Mini reto</div>
+    <h1>En <span style="font-family:'JetBrains Mono',monospace;color:#1a7a45">7y</span>, que es la variable?</h1>
+    <div class="options-grid" id="opts-2">
+      <button class="option-btn" onclick="answer(this, false, 'q2')"><span class="option-index">A</span> El numero 7</button>
+      <button class="option-btn" onclick="answer(this, true, 'q2')"><span class="option-index">B</span> La letra y</button>
+      <button class="option-btn" onclick="answer(this, false, 'q2')"><span class="option-index">C</span> La operacion de multiplicar</button>
+    </div>
+    <button class="btn-primary" id="btn-q2" style="display:none;" onclick="goTo(6)">Continuar</button>
+  </div>
+
+  <!-- Screen 6: Feedback 2 -->
+  <div class="screen" id="screen-6">
+    <div id="fb2"></div>
+    <button class="btn-primary" onclick="goTo(7)">Ver logro</button>
+  </div>
+
+  <!-- Screen 7: Cierre -->
+  <div class="screen" id="screen-7">
+    <div class="achievement-ring">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="16" stroke="#1a7a45" stroke-width="2"/>
+        <path d="M11 18l5 5 9-9" stroke="#1a7a45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="score-chip" id="score-chip">2/2 correctas</div>
+    <h1>Modulo completado</h1>
+    <p class="subtitle">Ya conoces las bases de las expresiones algebraicas.</p>
+    <div class="progress-section">
+      <div class="progress-labels">
+        <span>Modulo 1</span>
+        <span id="pct-label">100%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-track-fill" id="final-bar" style="width:0%"></div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="sendPrompt('Quiero continuar con el siguiente modulo sobre expresiones algebraicas')">Siguiente modulo &rarr;</button>
+  </div>
+</div>
+
+

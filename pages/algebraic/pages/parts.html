@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Conjuntos Numéricos · 3.º ESO</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.js"></script>
+<link rel="stylesheet" href="../css/numeric_one.css">
+</head>
+<body>
+<div id="app">
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress" style="width: 0%"></div>
+  </div>
+  <div class="step-label" id="step-label"></div>
+
+  <!-- Screen 0: Inicio -->
+  <div class="screen active" id="screen-0">
+    <div class="module-dots">
+      <div class="dot done"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <div class="tag">Modulo 2</div>
+    <h1>Terminos:<br>los bloques del algebra</h1>
+    <p class="subtitle">Toda expresion algebraica se divide en partes. Aprendes a verlas.</p>
+    <button class="btn-primary large" onclick="goTo(1)">Iniciar mision</button>
+  </div>
+
+  <!-- Screen 1: Concepto termino -->
+  <div class="screen" id="screen-1">
+    <div class="tag">Concepto 1</div>
+    <h1>Que es un termino</h1>
+    <div class="concept-box">
+      <p>Un <strong>termino</strong> es cada parte de una expresion separada por un signo + o &minus;.</p>
+      <div class="annotated">
+        <div class="term-block">
+          <div class="term-chip like">3x</div>
+          <div class="term-label">termino 1</div>
+        </div>
+        <div class="divider">+</div>
+        <div class="term-block">
+          <div class="term-chip like2">2y</div>
+          <div class="term-label">termino 2</div>
+        </div>
+        <div class="divider">&minus;</div>
+        <div class="term-block">
+          <div class="term-chip unlike">5</div>
+          <div class="term-label amber">termino 3</div>
+        </div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="goTo(2)">Lo tengo, siguiente</button>
+  </div>
+
+  <!-- Screen 2: Pregunta 1 -->
+  <div class="screen" id="screen-2">
+    <div class="tag">Pregunta 1</div>
+    <h1>Cuantos terminos tiene esta expresion?</h1>
+    <div class="expr-display">4a + 9b &minus; 3</div>
+    <div class="options-grid" id="opts-1" style="margin-top:1.5rem;">
+      <button class="option-btn" onclick="answer(this, false, 'q1')"><span class="option-index">A</span> 2 terminos</button>
+      <button class="option-btn" onclick="answer(this, true, 'q1')"><span class="option-index">B</span> 3 terminos</button>
+      <button class="option-btn" onclick="answer(this, false, 'q1')"><span class="option-index">C</span> 4 terminos</button>
+    </div>
+    <button class="btn-primary" id="btn-q1" style="display:none;" onclick="goTo(3)">Continuar</button>
+  </div>
+
+  <!-- Screen 3: Feedback 1 -->
+  <div class="screen" id="screen-3">
+    <div id="fb1"></div>
+    <button class="btn-primary" onclick="goTo(4)">Siguiente concepto</button>
+  </div>
+
+  <!-- Screen 4: Terminos semejantes -->
+  <div class="screen" id="screen-4">
+    <div class="tag">Concepto 2</div>
+    <h1>Terminos semejantes</h1>
+    <div class="concept-box">
+      <p>Dos terminos son <strong>semejantes</strong> si tienen la misma variable con el mismo exponente. Solo esos se pueden sumar.</p>
+      <div class="annotated" style="margin-top:1rem;">
+        <div class="term-block">
+          <div class="term-chip like">3x</div>
+          <div class="term-label">semejantes</div>
+        </div>
+        <div class="divider">+</div>
+        <div class="term-block">
+          <div class="term-chip like2">5x</div>
+          <div class="term-label">semejantes</div>
+        </div>
+        <div class="divider">+</div>
+        <div class="term-block">
+          <div class="term-chip unlike">2y</div>
+          <div class="term-label amber">diferente</div>
+        </div>
+      </div>
+      <p style="margin-top:1rem; font-size:0.88rem; color:#4a6e57;">3x + 5x = 8x &nbsp;&nbsp; pero &nbsp;&nbsp; 3x + 2y no se simplifica</p>
+    </div>
+    <button class="btn-primary" onclick="goTo(5)">Entendido</button>
+  </div>
+
+  <!-- Screen 5: Pregunta 2 -->
+  <div class="screen" id="screen-5">
+    <div class="tag">Pregunta 2</div>
+    <h1>Cuales son terminos semejantes?</h1>
+    <div class="options-grid" id="opts-2" style="margin-top:0.5rem;">
+      <button class="option-btn" onclick="answer(this, false, 'q2')">
+        <span class="option-index">A</span>
+        <span><span class="option-mono">3x</span> y <span class="option-mono">3y</span></span>
+      </button>
+      <button class="option-btn" onclick="answer(this, false, 'q2')">
+        <span class="option-index">B</span>
+        <span><span class="option-mono">x&sup2;</span> y <span class="option-mono">x</span></span>
+      </button>
+      <button class="option-btn" onclick="answer(this, true, 'q2')">
+        <span class="option-index">C</span>
+        <span><span class="option-mono">7x</span> y <span class="option-mono">&minus;2x</span></span>
+      </button>
+    </div>
+    <button class="btn-primary" id="btn-q2" style="display:none;" onclick="goTo(6)">Continuar</button>
+  </div>
+
+  <!-- Screen 6: Feedback 2 -->
+  <div class="screen" id="screen-6">
+    <div id="fb2"></div>
+    <button class="btn-primary" onclick="goTo(7)">Mini reto final</button>
+  </div>
+
+  <!-- Screen 7: Reducir terminos semejantes -->
+  <div class="screen" id="screen-7">
+    <div class="tag">Reto final</div>
+    <h1>Simplifica la expresion</h1>
+    <div class="expr-display" style="margin-bottom:1.25rem;">5x + 3y &minus; 2x + y</div>
+    <div class="options-grid" id="opts-3">
+      <button class="option-btn" onclick="answer(this, false, 'q3')">
+        <span class="option-index">A</span>
+        <span class="option-mono">7x + 4y</span>
+      </button>
+      <button class="option-btn" onclick="answer(this, true, 'q3')">
+        <span class="option-index">B</span>
+        <span class="option-mono">3x + 4y</span>
+      </button>
+      <button class="option-btn" onclick="answer(this, false, 'q3')">
+        <span class="option-index">C</span>
+        <span class="option-mono">5x + 3y</span>
+      </button>
+    </div>
+    <button class="btn-primary" id="btn-q3" style="display:none;" onclick="goTo(8)">Ver resultado</button>
+  </div>
+
+  <!-- Screen 8: Feedback 3 -->
+  <div class="screen" id="screen-8">
+    <div id="fb3"></div>
+    <button class="btn-primary" onclick="goTo(9)">Ver logro</button>
+  </div>
+
+  <!-- Screen 9: Cierre -->
+  <div class="screen" id="screen-9">
+    <div class="achievement-ring">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="16" stroke="#1a7a45" stroke-width="2"/>
+        <path d="M11 18l5 5 9-9" stroke="#1a7a45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="score-chip" id="score-chip">3/3 correctas</div>
+    <h1>Modulo 2 completado</h1>
+    <p class="subtitle">Ya distingues terminos, los clasificas y los reduces.</p>
+    <div class="progress-section">
+      <div class="progress-labels">
+        <span>Progreso del curso</span>
+        <span id="pct-label">50%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-track-fill" id="final-bar" style="width:0%"></div>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="sendPrompt('Continuar con el modulo 3 sobre operaciones con expresiones algebraicas')">Modulo 3 &rarr;</button>
+  </div>
+</div>
+
+

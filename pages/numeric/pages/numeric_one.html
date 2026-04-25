@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Conjuntos Numéricos · 3.º ESO</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.js"></script>
+<link rel="stylesheet" href="../css/numeric_one.css">
+</head>
+<body>
+
+<!-- ══════════════ HERO ══════════════ -->
+<header class="hero">
+  <!-- floating nums decoration -->
+  <span class="float-num" style="font-size:7rem;top:10px;left:5%;animation-delay:0s;">ℝ</span>
+  <span class="float-num" style="font-size:5rem;top:60px;right:8%;animation-delay:1.5s;">ℚ</span>
+  <span class="float-num" style="font-size:4rem;bottom:20px;left:18%;animation-delay:3s;">ℤ</span>
+  <span class="float-num" style="font-size:6rem;bottom:10px;right:18%;animation-delay:2s;">ℕ</span>
+
+  <div style="position:relative;z-index:1;">
+    <div class="hero-badge">📐 Bloque 2 · Matemáticas 3.º ESO</div>
+    <h1>Conjuntos Numéricos</h1>
+    <p>De contar manzanas a medir el universo: los números tienen familia,<br>¿quieres conocerla?</p>
+  </div>
+</header>
+
+<!-- ══════════════ INTRO ══════════════ -->
+<div class="container section">
+  <h2 class="section-title">¿Qué son los conjuntos numéricos?</h2>
+  <p class="section-sub">
+    Los números no son todos iguales. Desde que eras pequeño/a usas números para contar (1, 2, 3…),
+    pero con el tiempo aparecieron los negativos, las fracciones y hasta números que no pueden
+    escribirse como fracciones. La matemática los organiza en <strong>familias o conjuntos</strong>,
+    donde cada uno incluye al anterior y añade nuevos miembros. Entender esta estructura te ayudará
+    a saber qué operaciones puedes hacer y con qué tipo de número estás trabajando.
+  </p>
+  <div class="divider"></div>
+</div>
+
+<!-- ══════════════ SET CARDS ══════════════ -->
+<div class="container" style="padding-bottom:64px;">
+  <h2 class="section-title">Los cuatro grandes conjuntos</h2>
+  <p class="section-sub">Pasa el ratón por cada tarjeta para explorarlas.</p>
+
+  <div class="sets-grid">
+
+    <!-- N -->
+    <div class="set-card card-N" data-symbol="ℕ">
+      <div class="card-icon">🔢</div>
+      <h3>Números Naturales</h3>
+      <span class="symbol-badge">ℕ</span>
+      <p>Son los números que usamos para <strong>contar</strong> cosas. Empiezan en 0 (o en 1 según el contexto) y van aumentando sin fin.</p>
+      <p class="examples">0, 1, 2, 3, 4, 5, 6 …</p>
+      <p style="font-size:.82rem;color:#93c5fd;">📅 <em>Cuántos días tiene el mes, cuántos alumnos hay en clase, cuántos goles marcó tu equipo.</em></p>
+      <div class="mini-practice">
+        <strong>Mini práctica</strong>
+        Tienes 3 hermanos y 2 más te visitan hoy. ¿Cuántos hay en casa?
+        → 3 + 2 = <strong>5</strong> &isin; ℕ ✓
+      </div>
+      <p style="margin-top:12px;font-size:.82rem;color:#7dd3fc;">📏 En la recta numérica ocupan desde 0 hacia la derecha, con paso 1.</p>
+    </div>
+
+    <!-- Z -->
+    <div class="set-card card-Z" data-symbol="ℤ">
+      <div class="card-icon">⬅️</div>
+      <h3>Números Enteros</h3>
+      <span class="symbol-badge">ℤ</span>
+      <p>Incluyen los naturales <strong>y sus opuestos negativos</strong>. Permiten expresar pérdidas, temperaturas bajo cero o deudas.</p>
+      <p class="examples">… −3, −2, −1, 0, 1, 2, 3 …</p>
+      <p style="font-size:.82rem;color:#93c5fd;">🌡️ <em>−5 °C en invierno, debes 10 € a un amigo, el ascensor baja al sótano −2.</em></p>
+      <div class="mini-practice">
+        <strong>Mini práctica</strong>
+        La temperatura era 4 °C y bajó 7 grados.
+        → 4 − 7 = <strong>−3 °C</strong> &isin; ℤ ✓
+      </div>
+      <p style="margin-top:12px;font-size:.82rem;color:#7dd3fc;">📏 En la recta numérica se extienden infinitamente a ambos lados del 0.</p>
+    </div>
+
+    <!-- Q -->
+    <div class="set-card card-Q" data-symbol="ℚ">
+      <div class="card-icon">½</div>
+      <h3>Números Racionales</h3>
+      <span class="symbol-badge">ℚ</span>
+      <p>Todo número que puede escribirse como <strong>fracción p/q</strong> (con q ≠ 0). Incluyen decimales exactos y periódicos.</p>
+      <p class="examples">½, −¾, 0,75, 0,333… , −2</p>
+      <p style="font-size:.82rem;color:#93c5fd;">🍕 <em>Comer ¾ de pizza, pagar 1,50 €, dividir una hora en cuartos.</em></p>
+      <div class="mini-practice">
+        <strong>Mini práctica</strong>
+        Repartes una pizza en 8 trozos y comes 3.
+        → 3/8 = <strong>0,375</strong> &isin; ℚ ✓
+      </div>
+      <p style="margin-top:12px;font-size:.82rem;color:#7dd3fc;">📏 Los racionales son <em>densos</em>: entre dos de ellos siempre hay otro.</p>
+    </div>
+
+    <!-- R -->
+    <div class="set-card card-R" data-symbol="ℝ">
+      <div class="card-icon">√</div>
+      <h3>Números Reales</h3>
+      <span class="symbol-badge">ℝ</span>
+      <p>Incluyen todos los anteriores <strong>más los irracionales</strong>: decimales infinitos no periódicos que no son fracciones exactas.</p>
+      <p class="examples">√2 ≈ 1,414…, π ≈ 3,1415…, e ≈ 2,718…</p>
+      <p style="font-size:.82rem;color:#93c5fd;">📐 <em>La diagonal de un cuadrado de lado 1, la longitud de una circunferencia de radio 1.</em></p>
+      <div class="mini-practice">
+        <strong>Mini práctica</strong>
+        Un cuadrado tiene área 2 m². Su lado mide:
+        → √2 ≈ <strong>1,414 m</strong> &isin; ℝ (pero ∉ ℚ) ✓
+      </div>
+      <p style="margin-top:12px;font-size:.82rem;color:#7dd3fc;">📏 Los reales "llenan" completamente la recta numérica sin dejar huecos.</p>
+    </div>
+
+  </div>
+
+  <!-- Number line SVG -->
+  <div class="numline-wrap">
+    <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:6px;color:#fff;">La recta numérica</h3>
+    <p style="font-size:.88rem;color:#7dd3fc;margin-bottom:20px;">Todos los conjuntos conviven en ella — cada uno ocupa un pedazo mayor.</p>
+    <svg class="numline-svg" viewBox="0 0 700 90" xmlns="http://www.w3.org/2000/svg">
+      <!-- axis -->
+      <defs>
+        <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+          <polygon points="0 0,8 3,0 6" fill="#60a5fa"/>
+        </marker>
+      </defs>
+      <line x1="30" y1="50" x2="670" y2="50" stroke="#60a5fa" stroke-width="2" marker-end="url(#arr)"/>
+      <line x1="670" y1="50" x2="30" y2="50" stroke="#60a5fa" stroke-width="2" marker-end="url(#arr)"/>
+
+      <!-- ticks & labels -->
+      <g fill="#93c5fd" font-family="Sora,sans-serif" font-size="13" text-anchor="middle">
+        <g transform="translate(100,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">−3</text></g>
+        <g transform="translate(167,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">−2</text></g>
+        <g transform="translate(234,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">−1</text></g>
+        <g transform="translate(301,50)"><line y1="-8" y2="8" stroke="#7dd3fc" stroke-width="2"/><text y="24" fill="#7dd3fc" font-size="14" font-weight="700">0</text></g>
+        <g transform="translate(368,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">1</text></g>
+        <g transform="translate(435,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">2</text></g>
+        <g transform="translate(502,50)"><line y1="-6" y2="6" stroke="#60a5fa" stroke-width="1.5"/><text y="22" fill="#93c5fd">3</text></g>
+
+        <!-- special points -->
+        <!-- sqrt(2) ≈ 368+1.414*67 = 368+94.7 = ~463 -->
+        <circle cx="462" cy="50" r="4" fill="#34d399"/>
+        <text x="462" y="38" font-size="11" fill="#34d399" text-anchor="middle">√2</text>
+
+        <!-- pi ≈ 368+3.14*67 = 368+210 = too far, scale: 301 + pi*67 = 301+210=511 -->
+        <circle cx="511" cy="50" r="4" fill="#34d399"/>
+        <text x="511" y="38" font-size="11" fill="#34d399" text-anchor="middle">π</text>
+
+        <!-- -1/2 = 301 - 0.5*67 = 301-33.5 = 267.5 -->
+        <circle cx="268" cy="50" r="4" fill="#a5b4fc"/>
+        <text x="268" y="38" font-size="11" fill="#a5b4fc" text-anchor="middle">−½</text>
+      </g>
+
+      <!-- legend -->
+      <g font-family="DM Sans,sans-serif" font-size="11">
+        <circle cx="50" cy="80" r="4" fill="#3b82f6"/><text x="60" y="84" fill="#93c5fd">ℕ = {0,1,2…}</text>
+        <circle cx="200" cy="80" r="4" fill="#0ea5e9"/><text x="210" y="84" fill="#93c5fd">ℤ añade negativos</text>
+        <circle cx="350" cy="80" r="4" fill="#a5b4fc"/><text x="360" y="84" fill="#93c5fd">ℚ añade fracciones</text>
+        <circle cx="490" cy="80" r="4" fill="#34d399"/><text x="500" y="84" fill="#93c5fd">ℝ añade irracionales</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- ══════════════ INCLUSION ══════════════ -->
+<div class="container" style="padding-bottom:64px;">
+  <h2 class="section-title">¿Cómo se incluyen unos dentro de otros?</h2>
+  <p class="section-sub">Imagina muñecas rusas: cada conjunto "cabe" dentro del siguiente.</p>
+
+  <div class="inclusion-wrap">
+    <div class="nested-sets">
+      <div class="ring ring-R"><span>ℝ Reales</span></div>
+      <div class="ring ring-Q"><span>ℚ Racionales</span></div>
+      <div class="ring ring-Z"><span>ℤ Enteros</span></div>
+      <div class="ring ring-N"><span>ℕ</span></div>
+    </div>
+
+    <div class="inclusion-text">
+      <h3>De menor a mayor: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</h3>
+
+      <div class="chain">
+        <span class="chain-item" style="background:#1d4ed840;color:#93c5fd;border:1px solid #3b82f6">ℕ</span>
+        <span style="color:#60a5fa">⊂</span>
+        <span class="chain-item" style="background:#164e6340;color:#7dd3fc;border:1px solid #0ea5e9">ℤ</span>
+        <span style="color:#60a5fa">⊂</span>
+        <span class="chain-item" style="background:#1e3a8a40;color:#a5b4fc;border:1px solid #6366f1">ℚ</span>
+        <span style="color:#60a5fa">⊂</span>
+        <span class="chain-item" style="background:#0c4a6e40;color:#6ee7b7;border:1px solid #10b981">ℝ</span>
+      </div>
+
+      <p>El símbolo <strong>⊂</strong> significa "está contenido en". Todo natural es también un entero, todo entero es racional, y todo racional es real. Pero <strong>no al revés</strong>: π es real pero no racional.</p>
+      <p>Cuando amplías el conjunto, <strong>ganas poder</strong>: puedes restar (ℤ), dividir (ℚ), y medir cualquier longitud (ℝ).</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ QUIZ ══════════════ -->
+<div class="container" style="padding-bottom:64px;">
+  <h2 class="section-title">Zona interactiva</h2>
+  <p class="section-sub">Pon a prueba lo que has aprendido. ¡Sin presión, puedes repetirlo!</p>
+
+  <div class="quiz-section">
+    <div class="quiz-progress" id="qProgress"></div>
+
+    <div id="quizCards"></div>
+    <div class="score-result" id="scoreResult">
+      <div class="score-big" id="scoreBig">0/5</div>
+      <p class="score-msg" id="scoreMsg"></p>
+      <button class="btn-primary" style="margin-top:16px;" onclick="resetQuiz()">🔄 Intentar de nuevo</button>
+    </div>
+
+    <!-- Real-life activity -->
+    <div class="activity-box">
+      <h4>🌍 Actividad real: La compra del supermercado</h4>
+      <p>Imagina que vas al supermercado. Clasifica cada dato en su conjunto numérico (ℕ, ℤ, ℚ o ℝ):</p>
+      <ul class="activity-items">
+        <li>🛒 Compras <strong>4 yogures</strong> → ¿qué conjunto? <span style="color:#38bdf8">ℕ (número de objetos)</span></li>
+        <li>💳 Tu saldo en la app es <strong>−2,50 €</strong> (debes dinero) → <span style="color:#38bdf8">ℤ o ℚ (número negativo y decimal)</span></li>
+        <li>🧃 El zumo pesa <strong>1,75 kg</strong> → <span style="color:#38bdf8">ℚ (fracción exacta = 7/4)</span></li>
+        <li>📐 El lado de una caja cuadrada con área <strong>2 dm²</strong> mide √2 ≈ 1,414… dm → <span style="color:#38bdf8">ℝ (irracional)</span></li>
+        <li>🌡️ La nevera está a <strong>−18 °C</strong> → <span style="color:#38bdf8">ℤ (entero negativo)</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ CLOSING ══════════════ -->
+<div class="container">
+  <div class="closing">
+    <h3>✅ Resumen del bloque</h3>
+    <p>
+      Los conjuntos numéricos son una forma de organizar los números según sus propiedades.
+      Empezamos contando con <strong>ℕ</strong>, cruzamos el cero con <strong>ℤ</strong>,
+      dividimos con <strong>ℚ</strong> y medimos cualquier longitud con <strong>ℝ</strong>.
+      Cada familia amplía la anterior y nos da más herramientas matemáticas.
+    </p>
+    <blockquote>
+      💭 ¿Puedes pensar en una situación de tu día a día que necesite usar un número irracional? ¿O en algo que solo puedas describir con un número negativo?
+    </blockquote>
+  </div>
+</div>
+
+
+</body>
+</html>
